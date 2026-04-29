@@ -1,0 +1,13 @@
+site_id,site_name,district,cluster_id,tier,proposed_store_type,proposed_size_sqm,latitude,longitude,proposed_monthly_rent_vnd_m,visibility_score,accessibility_score,foot_traffic_index,nearby_competitors_500m,own_stores_within_1km,population_500m,population_1km,revenue_forecast_vnd_m,projected_rent_to_revenue_pct,capex_estimate_vnd_m,payback_months_estimate,evaluation_status
+SITE-01,Vincom Center D1,District 1,CLU-A,Premium,Flagship,130,10.774056,106.698582,185,5,5,92,5,6,9200,22000,842.7,22.0,2400,16,Under Review
+SITE-02,Lê Thánh Tôn Corner,District 1,CLU-A,Premium,Standard,62,10.777268,106.704737,145,4,4,79,4,7,7800,18500,468.8,30.9,1178,14,Under Review
+SITE-03,Sala Đại Quang Minh,District 2,CLU-E,Premium,Flagship,145,10.790377,106.747675,198,5,5,88,2,2,4200,11000,607.8,32.6,1954,18,Approved
+SITE-04,Mạc Đĩnh Chi,District 3,CLU-A,Premium,Standard,58,10.776022,106.689244,118,4,5,74,3,5,6500,15000,491.6,24.0,702,8,Under Review
+SITE-05,Emart Go Vap,Go Vap,CLU-B,Mid,Standard,55,10.84012,106.670469,68,3,4,65,2,3,5500,14000,220.8,30.8,685,17,Approved
+SITE-06,Him Lam Phu An,District 9,CLU-G,Mid,Standard,50,10.878216,106.614112,72,3,3,58,1,2,3800,10500,261.9,27.5,1215,26,Under Review
+SITE-07,Vinhomes Grand Park,District 9,CLU-G,Mid,Flagship,118,10.882627,106.610929,82,4,4,76,0,1,8500,22000,370.8,22.1,2578,39,Approved
+SITE-08,Nguyễn Văn Linh D7,District 7,CLU-C,Mid,Kiosk,28,10.732775,106.72301,52,3,4,61,3,4,5200,13500,84.6,61.5,442,29,Under Review
+SITE-09,Giga Mall Thu Duc,Thu Duc,CLU-E,Premium,Standard,65,10.847625,106.753443,88,4,5,82,1,2,6800,17000,566.2,15.5,1100,11,Approved
+SITE-10,Coopmart Hoc Mon,Hoc Mon,CLU-G,Economy,Kiosk,25,10.884772,106.598296,22,2,3,44,0,1,2100,7500,98.0,22.4,463,26,Under Review
+SITE-11,Trung Sơn D7,District 7,CLU-C,Mid,Standard,52,10.727618,106.725937,74,3,3,55,2,3,4300,11000,360.2,20.5,1240,19,Rejected
+SITE-12,Bình Dương Grand,Hoc Mon,CLU-G,Economy,Standard,58,10.892306,106.592336,42,2,3,48,0,1,2800,8000,172.0,24.4,1114,36,Under Review

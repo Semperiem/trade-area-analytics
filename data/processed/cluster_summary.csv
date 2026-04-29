@@ -1,0 +1,9 @@
+cluster_id,cluster_name,tier,lat_center,lon_center,area_sqkm,store_target,cluster_status,avg_monthly_rev_vnd_m,active_stores,market_saturation_pct,nso_slots_remaining
+CLU-A,CBD Core,Premium,10.7769,106.699,12.4,12,Stable,586.4625,8,66.7,4
+CLU-B,North Ring,Mid,10.82,106.675,28.7,10,Growing,311.6726315789474,8,80.0,2
+CLU-C,South Belt,Mid,10.738,106.71,34.2,9,Growing,276.68333333333334,8,88.9,1
+CLU-D,West Hub,Economy,10.754,106.659,22.8,7,Stable,129.08472222222224,6,85.7,1
+CLU-E,East Corridor,Premium,10.805,106.752,45.1,11,Growing,512.61,5,45.5,6
+CLU-F,University Belt,Economy,10.87,106.76,31.5,6,Stable,134.10416666666666,2,33.3,4
+CLU-G,Suburban North,Economy,10.885,106.61,89.3,4,Watch,131.025,1,25.0,3
+CLU-H,Airport Corridor,Mid,10.802,106.658,18.9,6,Stable,279.3619047619048,7,116.7,0

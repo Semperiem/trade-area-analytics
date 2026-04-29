@@ -1,0 +1,51 @@
+store_id,store_name,district,cluster_id,cluster_name,cluster_tier,store_type,floor_level,size_sqm,latitude,longitude,opening_date,close_date,status,monthly_rent_vnd_m,capex_vnd_m,visibility_score,accessibility_score,nearby_competitors_500m,own_stores_within_1km,lease_term_years,next_renewal_date
+BR-001,Nguyễn Huệ Flagship,District 1,CLU-A,CBD Core,Premium,Flagship,1,117,10.781283,106.699922,2021-03-15,,Active,289.6,1422,5,5,8,2,3,2026-03-15
+BR-002,Đồng Khởi Premium,District 1,CLU-A,CBD Core,Premium,Standard,1,62,10.781078,106.705477,2021-06-01,,Active,126.2,891,5,5,7,0,3,2026-06-01
+BR-003,Lê Lợi Central,District 1,CLU-A,CBD Core,Premium,Standard,1,63,10.779202,106.706064,2022-01-10,,Active,109.3,1010,4,5,9,1,5,2025-01-10
+BR-004,Hàm Nghi Tower,District 1,CLU-A,CBD Core,Premium,Kiosk,2,24,10.782142,106.703007,2022-04-01,,Active,48.6,641,3,4,6,2,3,2027-04-01
+BR-005,Pasteur Corner,District 1,CLU-A,CBD Core,Premium,Standard,1,56,10.781354,106.696014,2023-02-14,,Active,95.3,750,4,4,7,1,5,2028-02-14
+BR-006,Nam Kỳ Khởi Nghĩa,District 3,CLU-A,CBD Core,Premium,Standard,1,58,10.780816,106.69648,2021-09-01,,Active,120.2,955,4,5,5,0,5,2024-09-01
+BR-007,Đinh Tiên Hoàng Flagship,District 3,CLU-A,CBD Core,Premium,Flagship,1,109,10.770979,106.688611,2022-07-01,,Active,285.5,1868,5,4,6,0,3,2027-07-01
+BR-008,Võ Thị Sáu,District 3,CLU-A,CBD Core,Premium,Standard,1,72,10.780104,106.685998,2023-05-01,,Active,153.2,902,3,4,4,2,5,2026-05-01
+BR-009,Trần Hưng Đạo D4,District 4,CLU-C,South Belt,Mid,Standard,1,75,10.76192,106.698236,2022-03-01,,Active,52.3,1162,3,4,5,0,5,2027-03-01
+BR-010,Khánh Hội Kiosk,District 4,CLU-C,South Belt,Mid,Kiosk,1,30,10.762283,106.708492,2023-08-01,,Active,33.4,392,2,3,3,1,3,2026-08-01
+BR-011,An Dương Vương,District 5,CLU-D,West Hub,Economy,Standard,1,76,10.756694,106.671538,2021-11-15,,Active,50.9,1063,3,4,4,1,3,2026-11-15
+BR-012,Sư Vạn Hạnh,District 5,CLU-D,West Hub,Economy,Kiosk,1,31,10.754947,106.668863,2022-09-01,,Active,19.0,414,3,3,3,0,3,2025-09-01
+BR-013,Phạm Đình Hổ,District 6,CLU-D,West Hub,Economy,Standard,1,74,10.754654,106.634743,2023-01-15,,Active,36.4,841,2,3,3,0,3,2028-01-15
+BR-014,Minh Phụng Kiosk,District 6,CLU-D,West Hub,Economy,Kiosk,1,37,10.749913,106.643542,2023-06-01,,Active,18.5,594,2,3,2,1,3,2026-06-01
+BR-015,Phú Mỹ Hưng Crescent,District 7,CLU-C,South Belt,Mid,Flagship,1,142,10.724563,106.715341,2021-04-01,,Active,146.3,1510,5,4,6,2,5,2026-04-01
+BR-016,Nguyễn Lương Bằng,District 7,CLU-C,South Belt,Mid,Standard,1,61,10.726637,106.725041,2022-02-01,,Active,69.5,846,4,4,5,1,5,2027-02-01
+BR-017,Lotte Mart D7 Kiosk,District 7,CLU-C,South Belt,Mid,Kiosk,3,27,10.729989,106.715302,2022-10-01,,Active,41.2,623,4,5,7,0,3,2027-10-01
+BR-018,Tân Quy Corner,District 7,CLU-C,South Belt,Mid,Standard,1,52,10.728454,106.729407,2023-09-01,,Active,85.0,942,3,3,4,2,5,2026-09-01
+BR-019,Tân Phong,District 7,CLU-C,South Belt,Mid,Standard,1,47,10.725742,106.728342,2024-01-15,,Active,61.3,849,3,4,3,1,5,2029-01-15
+BR-020,Nguyễn Chí Thanh D8,District 8,CLU-C,South Belt,Mid,Standard,1,42,10.732528,106.683506,2022-05-01,,Active,85.1,931,3,3,3,2,3,2027-05-01
+BR-021,Nguyễn Văn Cừ D10,District 10,CLU-D,West Hub,Economy,Standard,1,67,10.775346,106.670398,2021-08-01,,Active,40.5,677,3,4,4,0,3,2024-08-01
+BR-022,Ba Tháng Hai,District 10,CLU-D,West Hub,Economy,Kiosk,1,32,10.771278,106.662312,2022-11-01,,Active,21.4,401,3,3,3,0,3,2027-11-01
+BR-023,Điện Biên Phủ BT,Binh Thanh,CLU-B,North Ring,Mid,Flagship,1,130,10.813097,106.70735,2021-07-01,,Active,104.2,2546,4,4,5,1,3,2024-07-01
+BR-024,Xô Viết Nghệ Tĩnh,Binh Thanh,CLU-B,North Ring,Mid,Standard,1,53,10.816324,106.703124,2022-01-15,,Active,74.6,1260,4,4,5,1,3,2027-01-15
+BR-025,Ung Văn Khiêm,Binh Thanh,CLU-B,North Ring,Mid,Standard,1,80,10.811376,106.706072,2022-06-01,,Active,76.0,935,3,4,4,0,3,2025-06-01
+BR-026,Bùi Hữu Nghĩa Kiosk,Binh Thanh,CLU-B,North Ring,Mid,Kiosk,1,30,10.817021,106.716139,2023-03-01,,Active,33.1,383,3,3,4,0,5,2028-03-01
+BR-027,Hoàng Hoa Thám BT,Binh Thanh,CLU-B,North Ring,Mid,Standard,1,71,10.8083,106.712351,2024-02-01,,Active,87.4,720,3,4,3,2,5,2029-02-01
+BR-028,Phan Đăng Lưu,Phu Nhuan,CLU-H,Airport Corridor,Mid,Standard,1,47,10.794983,106.671899,2021-10-01,,Active,69.1,1189,4,4,5,1,3,2026-10-01
+BR-029,Hoàng Văn Thụ,Phu Nhuan,CLU-H,Airport Corridor,Mid,Kiosk,1,32,10.796374,106.686546,2022-08-01,,Active,32.3,427,3,3,4,0,5,2027-08-01
+BR-030,Nguyễn Kiệm,Phu Nhuan,CLU-H,Airport Corridor,Mid,Standard,1,53,10.793934,106.672019,2023-11-01,,Active,97.6,1230,3,4,3,1,3,2028-11-01
+BR-031,Trường Chinh TB,Tan Binh,CLU-H,Airport Corridor,Mid,Standard,1,46,10.807453,106.659795,2022-03-15,,Active,66.5,1152,4,4,5,1,3,2027-03-15
+BR-032,Cộng Hòa Flagship,Tan Binh,CLU-H,Airport Corridor,Mid,Flagship,1,140,10.799179,106.647011,2021-12-01,,Active,127.2,2518,4,5,6,2,5,2024-12-01
+BR-033,Lũy Bán Bích,Tan Binh,CLU-H,Airport Corridor,Mid,Standard,1,77,10.795164,106.658798,2022-07-15,,Active,60.2,1040,3,4,4,0,5,2027-07-15
+BR-034,Tân Bình Mall Kiosk,Tan Binh,CLU-H,Airport Corridor,Mid,Kiosk,2,37,10.796343,106.650465,2023-04-01,,Active,41.4,500,4,5,5,2,3,2026-04-01
+BR-035,Lê Quang Định,Go Vap,CLU-B,North Ring,Mid,Standard,1,53,10.830523,106.664774,2022-09-01,,Active,83.2,729,3,4,4,0,3,2027-09-01
+BR-036,Nơ Trang Long,Go Vap,CLU-B,North Ring,Mid,Standard,1,58,10.841408,106.670398,2023-02-01,,Active,89.0,1115,3,3,3,0,3,2028-02-01
+BR-037,Nguyễn Oanh Kiosk,Go Vap,CLU-B,North Ring,Mid,Kiosk,1,31,10.832397,106.66308,2023-07-01,,Active,30.0,440,3,3,2,2,3,2026-07-01
+BR-038,Thảo Điền Flagship,District 2,CLU-E,East Corridor,Premium,Flagship,1,124,10.789606,106.75849,2021-05-01,,Active,323.7,1332,5,4,4,0,3,2026-05-01
+BR-039,Vincom Megamall D2,District 2,CLU-E,East Corridor,Premium,Standard,2,70,10.789144,106.744894,2022-04-15,,Active,123.9,1278,5,5,6,0,3,2027-04-15
+BR-040,An Phú,District 2,CLU-E,East Corridor,Premium,Standard,1,59,10.793928,106.75607,2023-01-01,,Active,151.6,662,4,4,4,1,5,2026-01-01
+BR-041,Võ Văn Ngân,Thu Duc,CLU-E,East Corridor,Premium,Standard,1,60,10.858271,106.758749,2022-06-15,,Active,132.3,1044,3,4,4,0,5,2027-06-15
+BR-042,Kha Vạn Cân Kiosk,Thu Duc,CLU-E,East Corridor,Premium,Kiosk,1,23,10.85465,106.752601,2023-05-01,,Active,50.8,546,3,3,3,1,5,2028-05-01
+BR-043,Linh Trung University,Linh Trung,CLU-F,University Belt,Economy,Standard,1,52,10.869262,106.760965,2022-08-01,,Active,50.4,1181,3,4,2,0,5,2025-08-01
+BR-044,Võ Văn Ngân Univ,Linh Trung,CLU-F,University Belt,Economy,Kiosk,1,27,10.863065,106.766511,2023-10-01,,Active,25.2,443,2,3,2,0,5,2026-10-01
+BR-045,Hóc Môn Market,Hoc Mon,CLU-G,Suburban North,Economy,Standard,1,48,10.895336,106.588649,2022-11-01,,Active,32.6,725,2,3,2,0,3,2025-11-01
+BR-046,Bến Thành Kiosk,District 1,CLU-A,CBD Core,Premium,Kiosk,1,35,10.769786,106.695694,2021-01-01,2022-08-01,Closed,55.7,554,2,3,8,0,3,2026-01-01
+BR-047,Thái Văn Lung,District 1,CLU-A,CBD Core,Premium,Standard,1,54,10.776972,106.7069,2021-03-01,2022-11-01,Relocated,156.7,678,3,3,8,1,5,2024-03-01
+BR-048,Trần Não D2,District 2,CLU-E,East Corridor,Premium,Kiosk,1,37,10.78299,106.75234,2021-06-01,2023-03-01,Closed,39.5,462,2,2,5,1,3,2026-06-01
+BR-049,Huỳnh Tấn Phát D7,District 7,CLU-C,South Belt,Mid,Standard,1,46,10.737535,106.714731,2021-08-01,2023-04-01,Closed,94.5,714,2,2,3,2,5,2026-08-01
+BR-050,Tô Ký Hoc Mon,Hoc Mon,CLU-G,Suburban North,Economy,Kiosk,1,31,10.896273,106.598832,2021-10-01,2023-04-01,Closed,22.3,584,1,2,1,2,3,2026-10-01
